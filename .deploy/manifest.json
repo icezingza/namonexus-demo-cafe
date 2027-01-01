@@ -1,0 +1,26 @@
+{
+  "text": [
+    ".nojekyll",
+    "LICENSES.md",
+    "README.md",
+    "assets/OFL-1.1.txt",
+    "en.html",
+    "favicon.svg",
+    "index.html",
+    "sitemap.xml"
+  ],
+  "binary": {
+    "assets/gallery1-sm.webp": "09a692e1655c235ff4e11c7ee19c5180968a20a33911dd8728ece925913f7e7f",
+    "assets/gallery1.webp": "3281d530a8964b8d17e97043510e710187342eb2cc7a62b47421b9ca13625932",
+    "assets/gallery2-sm.webp": "9eafe818dbb218d000fb7791a5e345b2bcfc5da7386ce5983bd6304c05165b4e",
+    "assets/gallery2.webp": "f24ed3527067e7dfc37ce0d2e0150a3e07550f99d9f088096f94aaf26d57ba51",
+    "assets/gallery3-sm.webp": "7af48c157a88087c8f6ca383ed0cf3b0db7bf8ed07ece53fc9e0dc8e1b7de20e",
+    "assets/gallery3.webp": "c642f477c76b2ba835a57b27907dad08034cea56ca74773313e09d1c4899ffb6",
+    "assets/heading.woff2": "396bf6fe9c3662e42815ee81541ff7e64cf63078c7798237c991aeaa9471c79d",
+    "assets/hero-sm.webp": "4ceb8e979746cd2dd5373df59ad12c2664b3f74f1d838d5e69a96a74afbac842",
+    "assets/hero.webp": "f1522202097929675d009c3c7fefec148a0a3e29e94daa82cac6175292271bee",
+    "assets/og.jpg": "620c0af131a08cd0d9e4ef9cf73864d8f121d30badd9eecb03f947f560b9d153",
+    "assets/sarabun-400.woff2": "923b0f17756455c628d0717640b1d66eca1db679decd8ea15bc0b062f1bbde12",
+    "assets/sarabun-600.woff2": "d33417ed703f6bb6f13222e2db599f0a1e131f49dc50f4e038cc42fd538964e8"
+  }
+}
